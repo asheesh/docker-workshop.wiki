@@ -34,3 +34,13 @@ MAINTAINER:- The MAINTAINER instruction sets the Author field of the generated i
 COPY:- The COPY instruction copies new files or directories from <src> and adds them to the filesystem of the container at the path <dest>.
 
 WORKDIR:- The WORKDIR instruction sets the working directory for any RUN, CMD, ENTRYPOINT, COPY and ADD instructions that follow it in the Dockerfile. If the WORKDIR doesn’t exist, it will be created even if it’s not used in any subsequent Dockerfile instruction.
+
+RUN:- Specify commands to make changes to your Image and subsequently the Containers started from this Image. This includes updating packages, installing software, adding users, creating an initial database, setting up certificates, etc. These are the commands you would run at the command line to install and configure your application. This is one of the most important dockerfile directives
+
+EXPOSE:- The EXPOSE instruction informs Docker that the container listens on the specified network ports at runtime. You can specify whether the port listens on TCP or UDP, and the default is TCP if the protocol is not specified.
+
+ENTRYPOINT:- An ENTRYPOINT allows you to configure a container that will run as an executable.
+
+
+
+
