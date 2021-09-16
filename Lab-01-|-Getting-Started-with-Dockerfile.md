@@ -21,3 +21,16 @@ RUN mvn clean package
 EXPOSE 8080
 ENTRYPOINT [ "java", "-jar", "spring3HibernateApp.war" ]
 ```
+### to build the image from Dockerfile run the following command
+```
+docker build -t springapp:v1 Dockerfile .
+```
+
+
+FROM:- The FROM instruction initializes a new build stage and sets the Base Image for subsequent instructions. As such, a valid Dockerfile must start with a FROM instruction
+
+MAINTAINER:- The MAINTAINER instruction sets the Author field of the generated images. The LABEL instruction is a much more flexible version of this and you should use it instead, as it enables setting any metadata you require and can be viewed easily, for example with docker inspect. To set a label corresponding to the MAINTAINER field you could use:
+
+COPY:- The COPY instruction copies new files or directories from <src> and adds them to the filesystem of the container at the path <dest>.
+
+WORKDIR:- The WORKDIR instruction sets the working directory for any RUN, CMD, ENTRYPOINT, COPY and ADD instructions that follow it in the Dockerfile. If the WORKDIR doesn’t exist, it will be created even if it’s not used in any subsequent Dockerfile instruction.
