@@ -17,4 +17,8 @@ EXPOSE 8080
 ENTRYPOINT [ "java", "-jar", "target/salary-0.0.1-SNAPSHOT.jar" ]
 
 ```
- But its not fully optimized according to the best practices that we discussed in our presentation so we want you to further optimize the Dockerfile
+This is the Dockerfile that will do our of creating an image. But we want you all to create an optimized Dockerfile from the above file what we have learned in the presentation now
+
+Do share your optimized Dockerfile on the Linkedin workshop group 
+
+*Happy Learning
