@@ -4,14 +4,17 @@
 Now our goal is to optimize our Dockerfile
 
 ```
-FROM maven:3.3-jdk-8
+FROM ubuntu:latest
 MAINTAINER asheesh.gupta@opstree.com
+RUN apt update 
+RUN apt install maven -y
+RUN apt install net-tools
 WORKDIR /usr/src/mymaven/
 COPY . .
-RUN mvn clean install \
-&& mvn clean package
+RUN mvn clean install 
+RUN mvn clean package
 EXPOSE 8080
-ENTRYPOINT [ "java" ]
-CMD [ "-jar", "target/salary-0.0.1-SNAPSHOT.jar" ]
+ENTRYPOINT [ "java", "-jar", "target/salary-0.0.1-SNAPSHOT.jar" ]
+
 ```
  But its not fully optimized according to the best practices that we discussed in our presentation so we want you to further optimize the Dockerfile
