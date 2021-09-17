@@ -18,7 +18,6 @@ WORKDIR /usr/src/mymaven/
 COPY . .
 RUN mvn clean install \
 && mvn clean package
-RUN pwd
 
 FROM openjdk:8-jre
 WORKDIR /usr/src/mymaven
