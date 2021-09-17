@@ -26,3 +26,7 @@ EXPOSE 8080
 ENTRYPOINT [ "java" ]
 CMD [ "-jar", "salary-0.0.1-SNAPSHOT.jar" ]
 ```
+
+If we see this multistage Dockerfile it is more optimized than the previous Dockerfile but still, it needs to be modified according to the best practices and we want you all to do it and enjoy the learning process 
+
+Happy Learning
