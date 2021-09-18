@@ -7,7 +7,7 @@ Multi-stage builds are a method of organizing a Dockerfile to minimize the size 
 
 # Multistage Dockerfile
 With multi-stage builds, you use multiple FROM statements in your Dockerfile. Each FROM instruction can use a different base, and each of them begins a new stage of the build. You can selectively copy artifacts from one stage to another, leaving behind everything you don’t want in the final image. we are using the same application for our multistage Dockerfile i.e salaryv2
-clone this repo URL:- https://github.com/OT-TRAINING/DevOps_OT-micro_Training.git 
+clone this repo URL:- https://github.com/opstree/OT-Microservices.git
 then git checkout to salary-update and cd to salaryv2 and create the Dockerfile there
 ***
 
