@@ -8,7 +8,7 @@ A Dockerfile is a text document used to indicate to Docker a base image, the Doc
 * The docker build command processes this file generating a Docker Image in your Local Image Cache, which you can then start up using the docker run command, or push to a permanent Image Repository.
 
 ## Let's Write Our Own Dockerfile 
-We will build a java based Dockerfile. we will be using this repo for our java application https://github.com/OT-TRAINING/DevOps_OT-micro_Training.git checkout to salary-update and go to salaryv2 folder and create a Dockerfile given below
+We will build a java based Dockerfile. we will be using this repo for our java application https://github.com/opstree/OT-Microservices.git checkout to salary-update and go to salaryv2 folder and create a Dockerfile given below
 
 # Dockerfile
 ```
